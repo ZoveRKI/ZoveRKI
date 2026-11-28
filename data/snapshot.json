@@ -1,6 +1,6 @@
 {
   "login": "ZoveRKI",
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "user": {
     "name": null,
     "bio": null,
@@ -142,41 +142,6 @@
   "calendar": {
     "total": 465,
     "days": [
-      {
-        "date": "2025-11-23",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-11-30",
         "count": 0,
@@ -1994,6 +1959,11 @@
       },
       {
         "date": "2026-11-28",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2026-11-29",
         "count": 0,
         "level": 0
       }
