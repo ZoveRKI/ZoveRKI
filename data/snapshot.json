@@ -2117,9 +2117,9 @@
     }
   ],
   "sky": {
-    "phase": "night",
-    "event": "sunrise",
-    "at": "06:36 JST",
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:28 JST",
     "weather": "clear"
   }
 }
