@@ -1,6 +1,6 @@
 {
   "login": "ZoveRKI",
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "user": {
     "name": null,
     "bio": null,
@@ -140,7 +140,7 @@
     }
   ],
   "calendar": {
-    "total": 466,
+    "total": 469,
     "days": [
       {
         "date": "2025-12-07",
@@ -1974,13 +1974,18 @@
       },
       {
         "date": "2026-12-08",
-        "count": 1,
+        "count": 4,
         "level": 1
+      },
+      {
+        "date": "2026-12-09",
+        "count": 0,
+        "level": 0
       }
     ]
   },
   "activity": {
-    "commits": 433,
+    "commits": 436,
     "issues": 1,
     "pullRequests": 22,
     "reviews": 0,
@@ -2007,7 +2012,7 @@
         "commits": 1
       }
     ],
-    "privateCommits": 380
+    "privateCommits": 383
   },
   "privateLanguages": [
     {
@@ -2038,7 +2043,7 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 69085
+      "size": 69301
     },
     {
       "name": "SCSS",
@@ -2091,15 +2096,20 @@
       "size": 288
     },
     {
+      "name": "Vim Script",
+      "color": "#199f4b",
+      "size": 194
+    },
+    {
       "name": "Nu",
       "color": "#c9df40",
       "size": 92
     }
   ],
   "sky": {
-    "phase": "dusk",
-    "event": "sunset",
-    "at": "16:28 JST",
-    "weather": "clear"
+    "phase": "night",
+    "event": "sunrise",
+    "at": "06:39 JST",
+    "weather": "drizzle"
   }
 }
