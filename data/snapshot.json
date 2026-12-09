@@ -2107,9 +2107,9 @@
     }
   ],
   "sky": {
-    "phase": "night",
-    "event": "sunrise",
-    "at": "06:39 JST",
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:28 JST",
     "weather": "drizzle"
   }
 }
