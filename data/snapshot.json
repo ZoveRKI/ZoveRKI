@@ -140,7 +140,7 @@
     }
   ],
   "calendar": {
-    "total": 472,
+    "total": 478,
     "days": [
       {
         "date": "2025-12-07",
@@ -1984,13 +1984,13 @@
       },
       {
         "date": "2026-12-10",
-        "count": 0,
-        "level": 0
+        "count": 6,
+        "level": 2
       }
     ]
   },
   "activity": {
-    "commits": 439,
+    "commits": 445,
     "issues": 1,
     "pullRequests": 22,
     "reviews": 0,
@@ -2017,7 +2017,7 @@
         "commits": 1
       }
     ],
-    "privateCommits": 386
+    "privateCommits": 392
   },
   "privateLanguages": [
     {
@@ -2112,9 +2112,9 @@
     }
   ],
   "sky": {
-    "phase": "dawn",
+    "phase": "night",
     "event": "sunrise",
-    "at": "06:40 JST",
-    "weather": "drizzle"
+    "at": "06:41 JST",
+    "weather": "rain"
   }
 }
