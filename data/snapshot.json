@@ -1,6 +1,6 @@
 {
   "login": "ZoveRKI",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "user": {
     "name": null,
     "bio": null,
@@ -1986,6 +1986,11 @@
         "date": "2026-12-10",
         "count": 6,
         "level": 2
+      },
+      {
+        "date": "2026-12-11",
+        "count": 0,
+        "level": 0
       }
     ]
   },
@@ -2048,7 +2053,7 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 69814
+      "size": 69889
     },
     {
       "name": "SCSS",
@@ -2112,9 +2117,9 @@
     }
   ],
   "sky": {
-    "phase": "night",
-    "event": "sunrise",
-    "at": "06:41 JST",
-    "weather": "rain"
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:28 JST",
+    "weather": "clear"
   }
 }
