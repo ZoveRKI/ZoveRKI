@@ -1,6 +1,6 @@
 {
   "login": "ZoveRKI",
-  "asOf": "2026-12-12",
+  "asOf": "2026-12-13",
   "user": {
     "name": null,
     "bio": null,
@@ -142,41 +142,6 @@
   "calendar": {
     "total": 478,
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-14",
         "count": 0,
@@ -1996,6 +1961,11 @@
         "date": "2026-12-12",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0,
+        "level": 0
       }
     ]
   },
@@ -2122,9 +2092,9 @@
     }
   ],
   "sky": {
-    "phase": "night",
-    "event": "sunrise",
-    "at": "06:42 JST",
-    "weather": "overcast"
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:29 JST",
+    "weather": "cloudy"
   }
 }
