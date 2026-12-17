@@ -2112,9 +2112,9 @@
     }
   ],
   "sky": {
-    "phase": "dawn",
-    "event": "sunrise",
-    "at": "06:45 JST",
-    "weather": "cloudy"
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:30 JST",
+    "weather": "rain"
   }
 }
