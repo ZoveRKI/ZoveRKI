@@ -5,7 +5,7 @@
   "description": "ZoveRKI 的 GitHub 主页生成器：抓取数据，渲染终端风格的 SVG 切片和 README.md",
   "type": "module",
   "engines": {
-    "node": ">=26.13"
+    "node": ">=26.15.1"
   },
   "scripts": {
     "fetch-data": "node src/fetch.ts",
@@ -17,11 +17,11 @@
     "check": "pnpm typecheck && pnpm test"
   },
   "dependencies": {
-    "@fontsource/jetbrains-mono": "^5.3.0",
-    "subset-font": "^2.9.0"
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "subset-font": "^2.10.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "typescript": "^7.0.2"
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
   }
 }
