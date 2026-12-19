@@ -140,7 +140,7 @@
     }
   ],
   "calendar": {
-    "total": 483,
+    "total": 506,
     "days": [
       {
         "date": "2025-12-21",
@@ -160,7 +160,7 @@
       {
         "date": "2025-12-24",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2025-12-25",
@@ -865,7 +865,7 @@
       {
         "date": "2026-05-14",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-05-15",
@@ -960,7 +960,7 @@
       {
         "date": "2026-06-02",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-06-03",
@@ -1040,7 +1040,7 @@
       {
         "date": "2026-06-18",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-06-19",
@@ -1075,7 +1075,7 @@
       {
         "date": "2026-06-25",
         "count": 10,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-06-26",
@@ -1285,7 +1285,7 @@
       {
         "date": "2026-08-06",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-07",
@@ -1375,7 +1375,7 @@
       {
         "date": "2026-08-24",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-08-25",
@@ -1425,12 +1425,12 @@
       {
         "date": "2026-09-03",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-04",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-09-05",
@@ -1530,7 +1530,7 @@
       {
         "date": "2026-09-24",
         "count": 11,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-09-25",
@@ -1540,7 +1540,7 @@
       {
         "date": "2026-09-26",
         "count": 10,
-        "level": 3
+        "level": 2
       },
       {
         "date": "2026-09-27",
@@ -1579,12 +1579,12 @@
       },
       {
         "date": "2026-10-04",
-        "count": 1,
+        "count": 4,
         "level": 1
       },
       {
         "date": "2026-10-05",
-        "count": 6,
+        "count": 7,
         "level": 2
       },
       {
@@ -1625,7 +1625,7 @@
       {
         "date": "2026-10-13",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-10-14",
@@ -1665,7 +1665,7 @@
       {
         "date": "2026-10-21",
         "count": 5,
-        "level": 2
+        "level": 1
       },
       {
         "date": "2026-10-22",
@@ -1964,15 +1964,15 @@
       },
       {
         "date": "2026-12-20",
-        "count": 4,
-        "level": 1
+        "count": 23,
+        "level": 4
       }
     ]
   },
   "activity": {
-    "commits": 449,
+    "commits": 471,
     "issues": 1,
-    "pullRequests": 22,
+    "pullRequests": 23,
     "reviews": 0,
     "restricted": 0,
     "repos": [
@@ -1997,18 +1997,23 @@
         "commits": 1
       }
     ],
-    "privateCommits": 395
+    "privateCommits": 417
   },
   "privateLanguages": [
     {
+      "name": "Rust",
+      "color": "#dea584",
+      "size": 708180
+    },
+    {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 318188
+      "size": 531902
     },
     {
       "name": "Ruby",
       "color": "#701516",
-      "size": 122302
+      "size": 124987
     },
     {
       "name": "Go",
@@ -2016,49 +2021,49 @@
       "size": 115230
     },
     {
-      "name": "CSS",
-      "color": "#663399",
-      "size": 80180
-    },
-    {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 77761
-    },
-    {
-      "name": "Shell",
-      "color": "#89e051",
-      "size": 69889
+      "size": 100092
     },
     {
       "name": "SCSS",
       "color": "#c6538c",
-      "size": 61287
+      "size": 86647
     },
     {
-      "name": "Rust",
-      "color": "#dea584",
-      "size": 47661
+      "name": "CSS",
+      "color": "#663399",
+      "size": 82030
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "size": 71171
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 39323
+      "size": 60759
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 21924
+      "size": 41254
     },
     {
-      "name": "Makefile",
-      "color": "#427819",
-      "size": 5246
+      "name": "PowerShell",
+      "color": "#012456",
+      "size": 8863
     },
     {
       "name": "Dockerfile",
       "color": "#384d54",
-      "size": 4822
+      "size": 6400
+    },
+    {
+      "name": "Makefile",
+      "color": "#427819",
+      "size": 6288
     },
     {
       "name": "Batchfile",
@@ -2092,7 +2097,7 @@
     }
   ],
   "sky": {
-    "phase": "night",
+    "phase": "dawn",
     "event": "sunrise",
     "at": "06:46 JST",
     "weather": "drizzle"
