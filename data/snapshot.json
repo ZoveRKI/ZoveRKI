@@ -2122,7 +2122,7 @@
     }
   ],
   "sky": {
-    "phase": "day",
+    "phase": "dusk",
     "event": "sunset",
     "at": "16:30 JST",
     "weather": "clear"
