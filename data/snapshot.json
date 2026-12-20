@@ -2097,9 +2097,9 @@
     }
   ],
   "sky": {
-    "phase": "dawn",
-    "event": "sunrise",
-    "at": "06:46 JST",
-    "weather": "drizzle"
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:31 JST",
+    "weather": "rain"
   }
 }
