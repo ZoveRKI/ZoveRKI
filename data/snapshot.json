@@ -2112,7 +2112,7 @@
     }
   ],
   "sky": {
-    "phase": "night",
+    "phase": "dawn",
     "event": "sunrise",
     "at": "06:48 JST",
     "weather": "clear"
