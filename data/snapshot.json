@@ -140,7 +140,7 @@
     }
   ],
   "calendar": {
-    "total": 524,
+    "total": 537,
     "days": [
       {
         "date": "2025-12-21",
@@ -1664,7 +1664,7 @@
       },
       {
         "date": "2026-10-21",
-        "count": 5,
+        "count": 6,
         "level": 1
       },
       {
@@ -1839,7 +1839,7 @@
       },
       {
         "date": "2026-11-25",
-        "count": 1,
+        "count": 2,
         "level": 1
       },
       {
@@ -1989,13 +1989,13 @@
       },
       {
         "date": "2026-12-25",
-        "count": 7,
-        "level": 2
+        "count": 18,
+        "level": 3
       }
     ]
   },
   "activity": {
-    "commits": 486,
+    "commits": 498,
     "issues": 1,
     "pullRequests": 26,
     "reviews": 0,
@@ -2022,18 +2022,28 @@
         "commits": 1
       }
     ],
-    "privateCommits": 429
+    "privateCommits": 441
   },
   "privateLanguages": [
     {
-      "name": "Rust",
-      "color": "#dea584",
-      "size": 708180
-    },
-    {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 531902
+      "size": 781266
+    },
+    {
+      "name": "Rust",
+      "color": "#dea584",
+      "size": 732254
+    },
+    {
+      "name": "Go",
+      "color": "#00ADD8",
+      "size": 147295
+    },
+    {
+      "name": "SCSS",
+      "color": "#c6538c",
+      "size": 141839
     },
     {
       "name": "Ruby",
@@ -2041,24 +2051,14 @@
       "size": 124987
     },
     {
-      "name": "Go",
-      "color": "#00ADD8",
-      "size": 115230
-    },
-    {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 100092
     },
     {
-      "name": "SCSS",
-      "color": "#c6538c",
-      "size": 86647
-    },
-    {
       "name": "CSS",
       "color": "#663399",
-      "size": 82030
+      "size": 92903
     },
     {
       "name": "Shell",
@@ -2073,7 +2073,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "size": 41254
+      "size": 41900
     },
     {
       "name": "PowerShell",
@@ -2122,9 +2122,9 @@
     }
   ],
   "sky": {
-    "phase": "night",
-    "event": "sunrise",
-    "at": "06:49 JST",
-    "weather": "cloudy"
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:33 JST",
+    "weather": "drizzle"
   }
 }
