@@ -2038,12 +2038,12 @@
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "size": 802247
+      "size": 800112
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 150632
+      "size": 166698
     },
     {
       "name": "SCSS",
@@ -2068,7 +2068,7 @@
     {
       "name": "CSS",
       "color": "#663399",
-      "size": 92903
+      "size": 91551
     },
     {
       "name": "Shell",
@@ -2127,9 +2127,9 @@
     }
   ],
   "sky": {
-    "phase": "night",
-    "event": "sunrise",
-    "at": "06:49 JST",
+    "phase": "day",
+    "event": "sunset",
+    "at": "16:34 JST",
     "weather": "clear"
   }
 }
