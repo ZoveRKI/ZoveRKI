@@ -1,6 +1,6 @@
 {
   "login": "ZoveRKI",
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "user": {
     "name": null,
     "bio": null,
@@ -1981,6 +1981,11 @@
         "date": "2026-12-30",
         "count": 1,
         "level": 1
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0,
+        "level": 0
       }
     ]
   },
@@ -2112,9 +2117,9 @@
     }
   ],
   "sky": {
-    "phase": "day",
-    "event": "sunset",
-    "at": "16:36 JST",
-    "weather": "clear"
+    "phase": "night",
+    "event": "sunrise",
+    "at": "06:50 JST",
+    "weather": "cloudy"
   }
 }
